@@ -1,0 +1,24 @@
+# Gradle
+.gradle/
+build/
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# macOS
+.DS_Store
+
+# KMM
+shared/build/
+*.xcworkspace
+*.xcodeproj
+
+# Build outputs
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE
+local.properties
